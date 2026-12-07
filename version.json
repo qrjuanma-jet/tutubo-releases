@@ -1,8 +1,8 @@
 {
-  "versionCode": 119,
-  "versionName": "15.9",
+  "versionCode": 120,
+  "versionName": "16.0",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v15.9:\n• Corrección específica para Google TV / Chromecast (sin alterar el comportamiento en móvil Android):\n  - Desatasco automático instantáneo de anuncios mid-roll o estados 'póster gris de Play' (readyState < 2) en modo música.\n  - Respuesta HTTP 204 al bloquear anuncios en TV, límite seguro de velocidad de salto (2x) para el decodificador Amlogic y eliminación del póster gris de WebView.\n  - Filtrado de códecs AV1/VP9 en modo solo-audio en TV para evitar conflictos de hardware con la app oficial de YouTube TV y prevención de oclusión 100% opaca.\n  - Ignorada la desconexión por reposo del mando Bluetooth en Google TV (ACTION_ACL_DISCONNECTED), WifiLock activo, keep-screen-on continuo mientras suena música y limpieza de Service Workers entre modo TV y Música.",
+  "releaseNotes": "Novedades de TuTubo v16.0:\n• Corrección definitiva detectada por logcat en Google TV / Chromecast: ignorado el evento espurio android.media.AUDIO_BECOMING_NOISY (causado por renegociaciones HDMI/CEC del televisor) que pausaba la música al minuto de reproducción.\n• Mantiene intacto el comportamiento en móvil Android (auriculares y Bluetooth del coche).",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
