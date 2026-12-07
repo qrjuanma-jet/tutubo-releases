@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "16.1",
+  "versionCode": 122,
+  "versionName": "16.2",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v16.1:\n• Solución definitiva al vaciado de buffers al ~0:59 en Google TV / Chromecast: bloqueo inmediato desde onPageStarted de los códecs VP9/AV1 (MediaSource, canPlayType y MediaCapabilities) en modo música TV para usar siempre el decodificador hardware H.264 (c2.amlogic.avc.decoder).\n• Corregido fallo en Google TV que dejaba la música a velocidad 2.0x tras saltar un anuncio.\n• Eliminadas llamadas a webView.url desde el hilo JavaBridge para evitar excepciones y pausas de memoria cada segundo.\n• Comportamiento en móvil Android 100% intacto.",
+  "releaseNotes": "Novedades de TuTubo v16.2:\n• Solución DEFINITIVA al corte en el 0:59 en Google TV / Chromecast (verificada en directo superando 2:10+ sin errores): sincronizado el User-Agent de Google TV con la versión real de Chromium del WebView (evitando el rechazo BotGuard/SABR por discrepancia con Sec-CH-UA).\n• Persistencia de inicio de sesión en Google TV: guardado automático de cookies (CookieManager.flush) en onPause/onStop/onDestroy y arranque directo con el User-Agent coherente en modo Música.\n• Corregidos errores de consola en media_bridge.js (protectVideoElement / lastEqualizedUrl) activando correctamente el ecualizador de volumen.\n• Comportamiento en móvil Android 100% intacto.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
