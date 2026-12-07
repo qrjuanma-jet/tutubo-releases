@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "15.8",
+  "versionCode": 119,
+  "versionName": "15.9",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v15.8:\n• Solución definitiva a los cortes a mitad de canción en Google TV / Chromecast (endpoints de sesión/streaming desbloqueados, falso positivo del adblocker corregido, menor CPU y recuperación en el mismo segundo).\n• Nuevo en Google TV: doble toque rápido en el botón central (OK) sobre Play para ver el videoclip a pantalla completa (Atrás/Cancelar vuelve al reproductor sin cortar la música).\n• Modo Música seleccionado por defecto al instalar por primera vez, con la lista precargada 👑 Queen Greatest Hits (Spotify) sonando directamente 'We Are The Champions'.\n• Guía de Ayuda (❓) totalmente actualizada con todas las funciones simbólicas de TuTubo.",
+  "releaseNotes": "Novedades de TuTubo v15.9:\n• Corrección específica para Google TV / Chromecast (sin alterar el comportamiento en móvil Android):\n  - Desatasco automático instantáneo de anuncios mid-roll o estados 'póster gris de Play' (readyState < 2) en modo música.\n  - Respuesta HTTP 204 al bloquear anuncios en TV, límite seguro de velocidad de salto (2x) para el decodificador Amlogic y eliminación del póster gris de WebView.\n  - Filtrado de códecs AV1/VP9 en modo solo-audio en TV para evitar conflictos de hardware con la app oficial de YouTube TV y prevención de oclusión 100% opaca.\n  - Ignorada la desconexión por reposo del mando Bluetooth en Google TV (ACTION_ACL_DISCONNECTED), WifiLock activo, keep-screen-on continuo mientras suena música y limpieza de Service Workers entre modo TV y Música.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
