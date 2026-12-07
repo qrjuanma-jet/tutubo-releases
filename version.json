@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "16.2",
+  "versionCode": 123,
+  "versionName": "16.3",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v16.2:\n• Solución DEFINITIVA al corte en el 0:59 en Google TV / Chromecast (verificada en directo superando 2:10+ sin errores): sincronizado el User-Agent de Google TV con la versión real de Chromium del WebView (evitando el rechazo BotGuard/SABR por discrepancia con Sec-CH-UA).\n• Persistencia de inicio de sesión en Google TV: guardado automático de cookies (CookieManager.flush) en onPause/onStop/onDestroy y arranque directo con el User-Agent coherente en modo Música.\n• Corregidos errores de consola en media_bridge.js (protectVideoElement / lastEqualizedUrl) activando correctamente el ecualizador de volumen.\n• Comportamiento en móvil Android 100% intacto.",
+  "releaseNotes": "Novedades de TuTubo v16.3:\n• Modo karaoke / vídeo a pantalla completa en Google TV (doble OK en Play/Pausa) perfeccionado:\n  - Eliminado el botón nativo de silenciar de YouTube en la esquina manteniendo intactos los subtítulos.\n  - Cruceta Izquierda / Derecha: atrasar y adelantar el vídeo 10 segundos con indicador OSD en pantalla.\n  - Cruceta Arriba / Abajo: canción anterior y siguiente directamente a pantalla completa.\n  - Botón OK / Centro: pausar y reanudar con indicador OSD.\n• Comportamiento en móvil Android 100% intacto.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
