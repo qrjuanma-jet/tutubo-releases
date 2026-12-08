@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "16.3",
+  "versionCode": 124,
+  "versionName": "16.4",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v16.3:\n• Modo karaoke / vídeo a pantalla completa en Google TV (doble OK en Play/Pausa) perfeccionado:\n  - Eliminado el botón nativo de silenciar de YouTube en la esquina manteniendo intactos los subtítulos.\n  - Cruceta Izquierda / Derecha: atrasar y adelantar el vídeo 10 segundos con indicador OSD en pantalla.\n  - Cruceta Arriba / Abajo: canción anterior y siguiente directamente a pantalla completa.\n  - Botón OK / Centro: pausar y reanudar con indicador OSD.\n• Comportamiento en móvil Android 100% intacto.",
+  "releaseNotes": "Novedades de TuTubo v16.4:\n• Eliminado el parpadeo continuo del aviso de YouTube (\"Inglés — Haz clic en ⚙️ para ir a la configuración\") al activar \"Forzar subtítulos en inglés\" en modo karaoke / vídeo a pantalla completa:\n  - Los subtítulos ahora se configuran una sola vez por canción sin recargar el motor cada 3,5 segundos.\n  - Se oculta automáticamente el cartel de aviso superior de YouTube manteniendo intactas las letras de la canción.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
