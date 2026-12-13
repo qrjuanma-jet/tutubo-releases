@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "16.4",
+  "versionCode": 125,
+  "versionName": "16.5",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v16.4:\n• Eliminado el parpadeo continuo del aviso de YouTube (\"Inglés — Haz clic en ⚙️ para ir a la configuración\") al activar \"Forzar subtítulos en inglés\" en modo karaoke / vídeo a pantalla completa:\n  - Los subtítulos ahora se configuran una sola vez por canción sin recargar el motor cada 3,5 segundos.\n  - Se oculta automáticamente el cartel de aviso superior de YouTube manteniendo intactas las letras de la canción.",
+  "releaseNotes": "Novedades de TuTubo v16.5:\n• Corregido el envío de peticion.tutubo por WhatsApp (ahora adjunta correctamente el archivo con tipo application/octet-stream y permisos ClipData).\n• Nuevo selector de 3 modos arriba a la izquierda en todas las pantallas (logo TuTubo + icono de Vídeo, Música o Podcast). El modo que dejes seleccionado se recuerda automáticamente en el siguiente inicio.\n• Eliminada la opción duplicada \"Inicio por defecto\" de los Ajustes.\n• Nuevo Modo Podcast calcado al Modo Música: cinta horizontal de canales añadidos (título \"Podcast\"), episodios ordenados de más reciente a más antiguo, etiqueta \"Ya reproducido\" en los episodios escuchados y pestaña \"🎙️ Podcasts\" añadida al buscador.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
