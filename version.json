@@ -1,8 +1,8 @@
 {
-  "versionCode": 131,
-  "versionName": "17.1",
+  "versionCode": 132,
+  "versionName": "17.2",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v17.1:\n• Eliminada la actualización masiva de todos los canales al abrir Podcast (que podía atascar la app).\n• Nuevo botón \"🔄\" junto al título \"Podcast\" para actualizar únicamente el canal seleccionado cuando tú quieras.\n• El gesto deslizar hacia abajo (pull-to-refresh) ahora actualiza solo el canal activo de forma rápida y fluida.\n• Google TV: añadido el botón \"🎙️ Podcast\" justo al lado de \"🎵 Música\" en la tarjeta que sale al mantener pulsado OK en modo Vídeos.",
+  "releaseNotes": "Novedades de TuTubo v17.2:\n• Tarjetas de episodios de Podcast mucho más claras: el título se muestra hasta en 3 líneas completas para leerse bien sin cortarse y se ha quitado el nombre del canal repetido de cada episodio.\n• Nueva línea de información en cada episodio con la fecha y hora de publicación (📅) y su duración (⏱️).\n• Arreglada la carga de transcripciones (botón T) usando la API nativa de YouTube para que funcione en la gran mayoría de episodios, incluidos los subtítulos autogenerados.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
