@@ -1,8 +1,8 @@
 {
-  "versionCode": 129,
-  "versionName": "16.9",
+  "versionCode": 130,
+  "versionName": "17.0",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v16.9:\n• Nuevo botón \"T\" en cada tarjeta de episodio del Modo Podcast para abrir su transcripción interactiva completa:\n  - Desplázate arrastrando con el dedo o con la cruceta del mando.\n  - Pulsa cualquier frase para resaltarla y saltar al instante exacto en que se dice en el episodio.\n  - Incluye buscador integrado (🔍) para localizar y resaltar palabras o frases en toda la transcripción y saltar al momento exacto.\n• Incluye todas las mejoras de v16.7 y v16.8 (actualización automática de todos los canales, pull-to-refresh y buscador en vivo en el podcast).",
+  "releaseNotes": "Novedades de TuTubo v17.0:\n• Nuevo apartado \"📓 Cuaderno\" en la barra horizontal de Canales (justo detrás de \"+ Podcast\").\n• Al pulsar y resaltar cualquier frase en la transcripción (\"T\"), ahora puedes elegir entre:\n  - ▶️ Ir al momento exacto del episodio.\n  - 📓 Guardar en Cuaderno (pudiendo editar la frase o palabra exacta antes de guardarla).\n• En el Cuaderno se muestran todas tus frases guardadas con canal, episodio y minuto exacto, buscador integrado, botón para ir al instante del vídeo y botón para borrar notas.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
