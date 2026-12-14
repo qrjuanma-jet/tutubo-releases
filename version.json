@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "16.5",
+  "versionCode": 126,
+  "versionName": "16.6",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v16.5:\n• Corregido el envío de peticion.tutubo por WhatsApp (ahora adjunta correctamente el archivo con tipo application/octet-stream y permisos ClipData).\n• Nuevo selector de 3 modos arriba a la izquierda en todas las pantallas (logo TuTubo + icono de Vídeo, Música o Podcast). El modo que dejes seleccionado se recuerda automáticamente en el siguiente inicio.\n• Eliminada la opción duplicada \"Inicio por defecto\" de los Ajustes.\n• Nuevo Modo Podcast calcado al Modo Música: cinta horizontal de canales añadidos (título \"Podcast\"), episodios ordenados de más reciente a más antiguo, etiqueta \"Ya reproducido\" en los episodios escuchados y pestaña \"🎙️ Podcasts\" añadida al buscador.",
+  "releaseNotes": "Novedades de TuTubo v16.6:\n• Modo Podcast recuerda el último canal abierto y al arrancar reproduce automáticamente el episodio más reciente publicado.\n• Al añadir un canal de podcast ahora se extrae exactamente la pestaña /videos del canal (orden real de más moderno a más antiguo, sin Shorts y con duración exacta).\n• Puedes pegar directamente el enlace de cualquier canal de YouTube (youtube.com/@..., /channel/..., /c/..., /user/...) en el buscador de TuTubo y pulsar Entrar desde cualquier pestaña para añadirlo como podcast.\n• Nuevo botón de ordenación en Modo Podcast: alterna entre \"🕒 Recientes\" (más moderno a más antiguo) y \"⏱️ Duración ↓\" (más extenso a menos extenso), mostrando la duración en cada episodio.\n• Barra de progreso naranja de lado a lado en cada tarjeta de episodio que se rellena exactamente hasta donde lo has escuchado (sustituye la etiqueta \"Ya reproducido\").",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
