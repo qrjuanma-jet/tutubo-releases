@@ -1,8 +1,8 @@
 {
-  "versionCode": 126,
-  "versionName": "16.6",
+  "versionCode": 128,
+  "versionName": "16.8",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v16.6:\n• Modo Podcast recuerda el último canal abierto y al arrancar reproduce automáticamente el episodio más reciente publicado.\n• Al añadir un canal de podcast ahora se extrae exactamente la pestaña /videos del canal (orden real de más moderno a más antiguo, sin Shorts y con duración exacta).\n• Puedes pegar directamente el enlace de cualquier canal de YouTube (youtube.com/@..., /channel/..., /c/..., /user/...) en el buscador de TuTubo y pulsar Entrar desde cualquier pestaña para añadirlo como podcast.\n• Nuevo botón de ordenación en Modo Podcast: alterna entre \"🕒 Recientes\" (más moderno a más antiguo) y \"⏱️ Duración ↓\" (más extenso a menos extenso), mostrando la duración en cada episodio.\n• Barra de progreso naranja de lado a lado en cada tarjeta de episodio que se rellena exactamente hasta donde lo has escuchado (sustituye la etiqueta \"Ya reproducido\").",
+  "releaseNotes": "Novedades de TuTubo v16.8:\n• Nuevo botón de búsqueda dentro del podcast junto a \"🕒 Recientes\": escribe una o varias palabras para filtrar en vivo los episodios por título y descripción.\n• Incluye todas las mejoras de v16.7: actualización automática de TODOS los canales de podcast al abrir, reproducción del nuevo episodio o del siguiente no reproducido (<80%) y gesto deslizar hacia abajo (pull-to-refresh) sobre la lista de episodios.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
