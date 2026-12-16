@@ -1,8 +1,8 @@
 {
-  "versionCode": 132,
-  "versionName": "17.2",
+  "versionCode": 133,
+  "versionName": "17.3",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v17.2:\n• Tarjetas de episodios de Podcast mucho más claras: el título se muestra hasta en 3 líneas completas para leerse bien sin cortarse y se ha quitado el nombre del canal repetido de cada episodio.\n• Nueva línea de información en cada episodio con la fecha y hora de publicación (📅) y su duración (⏱️).\n• Arreglada la carga de transcripciones (botón T) usando la API nativa de YouTube para que funcione en la gran mayoría de episodios, incluidos los subtítulos autogenerados.",
+  "releaseNotes": "Novedades de TuTubo v17.3:\n• Google TV: ocultada la barra superior izquierda de modos cuando estás en modo Vídeo (se sigue accediendo con pulsación larga en OK).\n• Móvil: los botones superiores de Vídeo, Música y Podcast ahora son más grandes y cómodos, y detectan automáticamente la posición del notch o cámara frontal (DisplayCutout) para aprovechar el hueco sin invadirlo.\n• Reproducción automática inteligente: ahora solo empieza a reproducir automáticamente en modo Música; en modo Vídeo y Podcast espera a que pulses un canal o un episodio/vídeo.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
