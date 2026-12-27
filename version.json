@@ -1,8 +1,8 @@
 {
-  "versionCode": 134,
-  "versionName": "17.4",
+  "versionCode": 136,
+  "versionName": "18.1",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v17.4:\n• Google TV: al mantener pulsado OK sobre la carátula de un Podcast o de una Lista de Música ahora se abre un menú manejable con el mando para moverla a la izquierda (⬅️) o a la derecha (➡️) en tiempo real, además de poder renombrarla.\n• Móvil: mantiene el arrastre con el dedo y la barra de renombrar sin cambios.",
+  "releaseNotes": "Novedades de TuTubo v18.1:\n• Nuevo selector de modo único desplegable con efecto de respiración arriba a la izquierda (mucho más grande y cómodo): pulsa para cambiar entre Vídeo, Música y Podcast (en Google TV modo Vídeo sigue oculto).\n• Memoria independiente Música y Podcast: TuTubo recuerda tu última lista de música, la última canción por lista y el último episodio de podcast sin mezclarse.\n• Actualización de Podcasts arreglada (lockupViewModel + cookie SOCS + RSS ordenado por fecha real).\n• Ordenar Listas y Podcasts en Google TV: arreglada la pulsación larga del botón OK en el mando.\n• Búsqueda de Listas arreglada (API pública de Deezer con carátulas reales).\n• Nuevo botón Shazam / Tararear (🎙) en Modo Música.\n• Nuevo modelo 20 min/día gratis + Ko-fi (con código QR en Google TV) para 30 días ilimitados.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
