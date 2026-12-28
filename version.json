@@ -1,8 +1,8 @@
 {
-  "versionCode": 137,
-  "versionName": "18.2",
+  "versionCode": 138,
+  "versionName": "18.3",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v18.2:\n• Bluetooth / Pantalla del coche arreglado al reproducir canciones directamente desde el buscador sin añadirlas a una lista: ahora muestra siempre su título, artista y álbum ('Búsqueda') en vez de volver a la canción anterior.\n• Detección real de cámara frontal (DisplayCutout safeInsetTop): la barra superior baja automáticamente por debajo de la cámara frontal para que el botón de borrar lista ni ningún otro botón queden tapados.\n• Botón desplegable de modo (Vídeo / Música / Podcast) más ancho y claro, ahora con texto junto al icono y efecto de respiración.",
+  "releaseNotes": "Novedades de TuTubo v18.3:\n• Barra superior inteligente alrededor del notch/cámara frontal (sin bajarla hacia abajo): en Vídeo permanece pegada arriba sin tapar el vídeo, y en Música/Podcast deja el hueco exacto para la cámara colocando el botón ancho de modo a la izquierda y escalando automáticamente los botones de acción a la derecha para que ninguno toque la cámara.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
