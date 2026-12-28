@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "18.3",
+  "versionCode": 139,
+  "versionName": "18.4",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v18.3:\n• Barra superior inteligente alrededor del notch/cámara frontal (sin bajarla hacia abajo): en Vídeo permanece pegada arriba sin tapar el vídeo, y en Música/Podcast deja el hueco exacto para la cámara colocando el botón ancho de modo a la izquierda y escalando automáticamente los botones de acción a la derecha para que ninguno toque la cámara.",
+  "releaseNotes": "Novedades de TuTubo v18.4:\n• Adaptación universal al notch / cámara frontal en cualquier posición superior (izquierda, centro o derecha), siempre manteniendo los botones en la parte superior sin bajar ni tapar el vídeo.\n• Si la cámara está en la esquina izquierda, la barra empieza automáticamente a su derecha; si está en la esquina derecha, termina a su izquierda; si está en el centro, deja el hueco central exacto.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
