@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "18.4",
+  "versionCode": 140,
+  "versionName": "18.5",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v18.4:\n• Adaptación universal al notch / cámara frontal en cualquier posición superior (izquierda, centro o derecha), siempre manteniendo los botones en la parte superior sin bajar ni tapar el vídeo.\n• Si la cámara está en la esquina izquierda, la barra empieza automáticamente a su derecha; si está en la esquina derecha, termina a su izquierda; si está en el centro, deja el hueco central exacto.",
+  "releaseNotes": "Novedades de TuTubo v18.5:\n• Corregido el actualizador de Podcasts: ampliado el rango de lectura de cada bloque lockupViewModel de YouTube (antes se cortaba a 6.000 bytes antes del ID de vídeo, dando 0/30 y cayendo siempre al RSS). Ahora detecta correctamente los 30 últimos vídeos reales del canal en orden de más reciente a más antiguo, con su duración y fecha/hora.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
