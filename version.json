@@ -1,8 +1,8 @@
 {
-  "versionCode": 140,
-  "versionName": "18.5",
+  "versionCode": 142,
+  "versionName": "18.7",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v18.5:\n• Corregido el actualizador de Podcasts: ampliado el rango de lectura de cada bloque lockupViewModel de YouTube (antes se cortaba a 6.000 bytes antes del ID de vídeo, dando 0/30 y cayendo siempre al RSS). Ahora detecta correctamente los 30 últimos vídeos reales del canal en orden de más reciente a más antiguo, con su duración y fecha/hora.",
+  "releaseNotes": "Novedades de TuTubo v18.7:\n• Al compartir cualquier enlace de YouTube o una canción de Spotify con TuTubo, ahora se añade siempre arriba en el Portapapeles de TuTubo y comienza a reproducirse al instante.\n• Eliminado el sistema de Shazam / Tararear y el permiso de micrófono (RECORD_AUDIO).",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
