@@ -1,8 +1,8 @@
 {
-  "versionCode": 143,
-  "versionName": "18.8",
+  "versionCode": 144,
+  "versionName": "18.9",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v18.8:\n• Nueva función Radio / Lista similar (📻) al estilo Spotify: al seleccionar una canción en tu lista (botón '📻 Radio') o desde el buscador (botón '📻'), TuTubo crea automáticamente una nueva lista con el nombre de esa canción llena de hasta 25 canciones similares y la pone a sonar al instante.",
+  "releaseNotes": "Novedades de TuTubo v18.9:\n• Al dejar pulsada una canción en Modo Música aparece un círculo naranja con una nota musical (♪) justo a la izquierda del círculo verde con el check (✓).\n• Al pulsar ese círculo naranja se crea automáticamente la lista \"Radio <artista>\" con canciones similares y empieza a reproducirse justo con la canción que dejaste pulsada.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
