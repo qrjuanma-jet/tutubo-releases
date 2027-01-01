@@ -1,8 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "18.9",
+  "versionCode": 146,
+  "versionName": "19.1",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v18.9:\n• Al dejar pulsada una canción en Modo Música aparece un círculo naranja con una nota musical (♪) justo a la izquierda del círculo verde con el check (✓).\n• Al pulsar ese círculo naranja se crea automáticamente la lista \"Radio <artista>\" con canciones similares y empieza a reproducirse justo con la canción que dejaste pulsada.",
+  "releaseNotes": "Novedades de TuTubo v19.1:\n• Cola compartida de Karaoke desde los móviles conectados al Google TV (servidor TCP LAN en puerto 49877).\n• En el móvil, al mantener pulsada una canción en Modo Música aparece un botón rosa de micrófono (🎤) a la izquierda del botón naranja de Radio (♪) para enviarla al instante a la lista de Karaoke de la TV.\n• También disponible el botón 🎤 directamente en cada resultado del menú Buscar.\n• En el Google TV, el panel de Karaoke muestra la cola en tiempo real con botones para reproducir (▶) o quitar (✕) canciones.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
