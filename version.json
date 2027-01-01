@@ -1,8 +1,8 @@
 {
-  "versionCode": 148,
-  "versionName": "19.3",
+  "versionCode": 149,
+  "versionName": "19.4",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v19.3:\n• ¡TuTubo ahora es 100% abierta y gratuita! Eliminados códigos de activación, límites de 20 min/día y avisos de Ko-fi.\n• Nueva pantalla de bienvenida al abrir con el logo oficial de DudePark y DUDEPARK.COM.\n• Nuevo botón de WhatsApp verde al lado de Buscar para compartir el APK de TuTubo directamente por WhatsApp.\n• Actualizada la guía de Ayuda y el estado en Ajustes.",
+  "releaseNotes": "Novedades de TuTubo v19.4:\n• Corregido el texto recortado en la pantalla de bienvenida: ahora muestra \"dudepark.com\" completo y centrado debajo del logo.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
