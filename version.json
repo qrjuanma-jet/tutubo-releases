@@ -1,8 +1,8 @@
 {
-  "versionCode": 146,
-  "versionName": "19.1",
+  "versionCode": 147,
+  "versionName": "19.2",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v19.1:\n• Cola compartida de Karaoke desde los móviles conectados al Google TV (servidor TCP LAN en puerto 49877).\n• En el móvil, al mantener pulsada una canción en Modo Música aparece un botón rosa de micrófono (🎤) a la izquierda del botón naranja de Radio (♪) para enviarla al instante a la lista de Karaoke de la TV.\n• También disponible el botón 🎤 directamente en cada resultado del menú Buscar.\n• En el Google TV, el panel de Karaoke muestra la cola en tiempo real con botones para reproducir (▶) o quitar (✕) canciones.",
+  "releaseNotes": "Novedades de TuTubo v19.2:\n• Actualizada la guía de Ayuda con todas las nuevas funciones: selector desplegable de modo, TuTubo Karaoke con QR y cola compartida, Radio similar (♪), modo Podcast con transcripción y Cuaderno, búsqueda Deezer/Spotify, Portapapeles automático, ordenación en Google TV y modelo 20 min/día gratis + Ko-fi.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
