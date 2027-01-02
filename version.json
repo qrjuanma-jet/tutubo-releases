@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "19.8",
+  "versionCode": 155,
+  "versionName": "20.0",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v19.8:\n• Eliminado el botón verde \"K\" (Canal K) de la tarjeta de control en modo Vídeo de Google TV.",
+  "releaseNotes": "Novedades de TuTubo v20.0:\n• Búsqueda predictiva en tiempo real: mientras escribes en Buscar (y en el buscador de Karaoke) aparecen hasta 6 sugerencias de YouTube debajo para elegir antes de terminar la palabra (táctil o mando TV).\n• Arreglada la selección del botón Radio (♪) con el mando de Google TV: al mantener OK sobre una canción el foco salta directamente al botón naranja Radio.\n• Radio Infinita (tipo Spotify): al acercarse al final de una lista \"Radio ...\" o terminar la última canción, añade automáticamente más canciones relacionadas sin parar.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
