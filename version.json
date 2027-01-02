@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "19.5",
+  "versionCode": 152,
+  "versionName": "19.7",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v19.5:\n• Karaoke sin QR: la Google TV y el móvil se encuentran y conectan automáticamente al estar ambos en modo Karaoke en la misma Wi-Fi.\n• Nuevo micrófono gigante en móvil orientado hacia abajo (hacia el micro físico), con bloqueo táctil accidental (solo reaccionan los botones), búsqueda de canciones añadiendo \"karaoke\" automáticamente y botón de Salir.\n• Cola lateral derecha en Google TV con reordenación por mando (D-Pad pulsar y mover o ▲/▼) y eliminación rápida.\n• Mucho más volumen de voz (soft-limiter) y menor retardo (paquetes de 5 ms + VOICE_RECOGNITION + USAGE_GAME + atenuación automática de la música).",
+  "releaseNotes": "Novedades de TuTubo v19.7:\n• Nuevo ajuste en Configuración: \"Mostrar función Karaoke\" (deshabilitada por defecto).\n• Iconos diferenciados en Google TV y en el selector de modos: Podcast ahora muestra \"Pdcst\" y Karaoke muestra un micrófono con una letra \"K\".",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
