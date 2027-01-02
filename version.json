@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "19.7",
+  "versionCode": 153,
+  "versionName": "19.8",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v19.7:\n• Nuevo ajuste en Configuración: \"Mostrar función Karaoke\" (deshabilitada por defecto).\n• Iconos diferenciados en Google TV y en el selector de modos: Podcast ahora muestra \"Pdcst\" y Karaoke muestra un micrófono con una letra \"K\".",
+  "releaseNotes": "Novedades de TuTubo v19.8:\n• Eliminado el botón verde \"K\" (Canal K) de la tarjeta de control en modo Vídeo de Google TV.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
