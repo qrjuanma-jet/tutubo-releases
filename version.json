@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "19.4",
+  "versionCode": 150,
+  "versionName": "19.5",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v19.4:\n• Corregido el texto recortado en la pantalla de bienvenida: ahora muestra \"dudepark.com\" completo y centrado debajo del logo.",
+  "releaseNotes": "Novedades de TuTubo v19.5:\n• Karaoke sin QR: la Google TV y el móvil se encuentran y conectan automáticamente al estar ambos en modo Karaoke en la misma Wi-Fi.\n• Nuevo micrófono gigante en móvil orientado hacia abajo (hacia el micro físico), con bloqueo táctil accidental (solo reaccionan los botones), búsqueda de canciones añadiendo \"karaoke\" automáticamente y botón de Salir.\n• Cola lateral derecha en Google TV con reordenación por mando (D-Pad pulsar y mover o ▲/▼) y eliminación rápida.\n• Mucho más volumen de voz (soft-limiter) y menor retardo (paquetes de 5 ms + VOICE_RECOGNITION + USAGE_GAME + atenuación automática de la música).",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
