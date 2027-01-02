@@ -1,8 +1,8 @@
 {
-  "versionCode": 155,
-  "versionName": "20.0",
+  "versionCode": 157,
+  "versionName": "20.2",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v20.0:\n• Búsqueda predictiva en tiempo real: mientras escribes en Buscar (y en el buscador de Karaoke) aparecen hasta 6 sugerencias de YouTube debajo para elegir antes de terminar la palabra (táctil o mando TV).\n• Arreglada la selección del botón Radio (♪) con el mando de Google TV: al mantener OK sobre una canción el foco salta directamente al botón naranja Radio.\n• Radio Infinita (tipo Spotify): al acercarse al final de una lista \"Radio ...\" o terminar la última canción, añade automáticamente más canciones relacionadas sin parar.",
+  "releaseNotes": "Novedades de TuTubo v20.2:\n• Karaoke Modo Fiesta sin pausa: en cuanto se elige una canción, la cola se autorrellena automáticamente con canciones de karaoke relacionadas (\"✨ Auto Fiesta\").\n• Prioridad manual inteligente: cuando alguien pide una canción manualmente (\"🙋\"), se coloca siempre justo después de la última elegida manualmente y delante de las automáticas.\n• Incluye todas las mejoras de v20.1 (micrófono gigante Nano Banana rotado 180°, foco TV en Karaoke y panel lateral como Dialog nativo).",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
