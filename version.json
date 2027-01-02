@@ -1,8 +1,8 @@
 {
-  "versionCode": 157,
-  "versionName": "20.2",
+  "versionCode": 159,
+  "versionName": "20.4",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v20.2:\n• Karaoke Modo Fiesta sin pausa: en cuanto se elige una canción, la cola se autorrellena automáticamente con canciones de karaoke relacionadas (\"✨ Auto Fiesta\").\n• Prioridad manual inteligente: cuando alguien pide una canción manualmente (\"🙋\"), se coloca siempre justo después de la última elegida manualmente y delante de las automáticas.\n• Incluye todas las mejoras de v20.1 (micrófono gigante Nano Banana rotado 180°, foco TV en Karaoke y panel lateral como Dialog nativo).",
+  "releaseNotes": "Novedades de TuTubo v20.4:\n• QR pequeño permanente en el panel de Karaoke TV para descargar TuTubo.apk en cualquier móvil Android que aún no la tenga.\n• Botón \"📶 Compartir Wi-Fi\" en Karaoke TV: guarda y muestra en código QR la red y contraseña Wi-Fi para que los invitados se conecten escaneando con la cámara.\n• Incluye la cola transparente de canciones pendientes de v20.3.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
