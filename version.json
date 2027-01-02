@@ -1,8 +1,8 @@
 {
-  "versionCode": 159,
-  "versionName": "20.4",
+  "versionCode": 160,
+  "versionName": "20.5",
   "apkUrl": "https://raw.githubusercontent.com/qrjuanma-jet/tutubo-releases/main/TuTubo.apk",
-  "releaseNotes": "Novedades de TuTubo v20.4:\n• QR pequeño permanente en el panel de Karaoke TV para descargar TuTubo.apk en cualquier móvil Android que aún no la tenga.\n• Botón \"📶 Compartir Wi-Fi\" en Karaoke TV: guarda y muestra en código QR la red y contraseña Wi-Fi para que los invitados se conecten escaneando con la cámara.\n• Incluye la cola transparente de canciones pendientes de v20.3.",
+  "releaseNotes": "Novedades de TuTubo v20.5:\n• Nuevo botón \"📝 Letra\" en el micrófono del móvil: muestra la letra de la canción actual totalmente sincronizada en tiempo real en la parte superior de la pantalla.\n• Nuevo botón \"👑 Master\": convierte uno de los móviles en la pantalla/estación principal de Karaoke (sustituto portátil de la Google TV) para montar una fiesta entre varios móviles y sacar el sonido por un altavoz Bluetooth.",
   "engines": [
     "https://yt.chocolatemoo53.com"
   ]
